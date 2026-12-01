@@ -1,2 +1,16 @@
-# Digital-Banking
-A Python-based banking system that manages savings and current accounts using OOP concepts and handles banking transactions.
+
+# Digital Banking System
+
+A Python project that manages Savings and Current Accounts using OOP concepts.
+
+## Concepts Used
+- Inheritance
+- Polymorphism
+- Encapsulation
+- Exception Handling
+
+## Features
+- Deposit and withdrawal
+- Simple interest calculation
+- Overdraft facility
+- Mini statement
